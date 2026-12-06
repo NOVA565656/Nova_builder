@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-production-auditor"
+version = "0.1.0"
+description = "Autonomous code and security auditor agent"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "click>=8.0.0",
+    "pydantic>=2.0.0",
+    "PyYAML>=6.0.0",
+    "requests>=2.28.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["auditor*"]

@@ -1,0 +1,5 @@
+- milestone 1 done: Project Skeleton & Offline Test Setup
+- milestone 2 done: Stack Detection & Exclusion Guardrails
+- milestone 3 done: Multi-Dimensional Analysis Engine
+- milestone 4 done: UI/UX & Zero-Finding Deep Research Protocol
+- milestone 5 done: Strict Reporting Schema & CLI Entrypoint
